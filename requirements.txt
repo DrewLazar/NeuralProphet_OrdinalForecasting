@@ -1,0 +1,13 @@
+# Environment used for the results reported in the paper.
+#
+#
+# TODO before archiving: run `pip freeze` on the cluster and replace the
+# unpinned lines below with the exact versions, and record the Python version.
+
+neuralprophet
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib>=3.4     # Figure.subfigures, used by real_data_decomposition.ipynb
+jupyter
